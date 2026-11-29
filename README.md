@@ -2,7 +2,7 @@
 
 Sprout Launcher 是一款面向 Windows 的 Minecraft Java 版桌面启动器，基于 **PySide6 + QML** 构建，主打开箱即用与界面一致性。
 
-当前版本：**0.3.2**
+当前版本：**0.3.3**
 
 ## 功能
 
