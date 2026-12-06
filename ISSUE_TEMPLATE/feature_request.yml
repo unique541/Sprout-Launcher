@@ -1,0 +1,41 @@
+name: 功能请求（走投票）
+description: 提交前请先到 Discussions 的功能投票区，避免重复
+title: "[功能] "
+labels: ["功能请求", "待确认"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **添加功能请优先去 [功能投票](/unique541/Sprout-Launcher/discussions/categories/ideas) 发帖**，那里能点赞投票，票数高的先做。
+        只有当你描述的是「现有功能存在缺陷/不符合预期」时才用本表单。
+
+  - type: input
+    id: feature
+    attributes:
+      label: 你希望实现什么
+      placeholder: 一句话说清楚
+    validations:
+      required: true
+
+  - type: textarea
+    id: scene
+    attributes:
+      label: 使用场景
+      description: 你在什么情况下需要它？现在是怎么绕过去做的？
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternative
+    attributes:
+      label: 你考虑过的替代方案
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已确认 Discussions 功能投票区没有相同建议
+          required: true
