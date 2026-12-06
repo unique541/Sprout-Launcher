@@ -1,0 +1,14 @@
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        随便聊。启动器使用体验、模组推荐、联机组队、跑图分享都行。
+        反馈缺陷去 [Issues](/unique541/Sprout-Launcher/issues/new/choose)，提功能去[功能投票](/unique541/Sprout-Launcher/discussions/categories/ideas)。
+
+  - type: textarea
+    id: content
+    attributes:
+      label: 想说的话
+    validations:
+      required: true
