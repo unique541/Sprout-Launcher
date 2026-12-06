@@ -1,0 +1,43 @@
+title: "[建议] "
+labels: ["功能请求"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里是功能投票区。发帖后其他人可以给这条建议**点赞投票**，票数越高越可能被排进开发计划。
+        发之前先翻一下已有的帖子，重复的建议请直接给原帖点赞，别另开新帖分票。
+
+  - type: input
+    id: summary
+    attributes:
+      label: 功能一句话概括
+      placeholder: 例如 支持导入 HMCL / PCL 的游戏目录
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体希望怎么实现
+      description: 越具体越好，能画草图、贴参考软件截图更好
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 为什么需要它
+      description: 现在你被什么问题卡住了？
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 对你来说的重要程度
+      options:
+        - 没有它我基本没法用
+        - 有没有都行，但能省很多事
+        - 锦上添花
+    validations:
+      required: true
