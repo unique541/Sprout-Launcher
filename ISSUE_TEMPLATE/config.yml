@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 功能投票 · 在 Discussions 提交新功能建议
+    url: https://github.com/unique541/Sprout-Launcher/discussions/categories/ideas
+    about: 想给启动器加功能？先在这里发帖，让大家点赞投票，票数高的优先排期。
+  - name: 常见疑难 · 先看这里再提问
+    url: https://github.com/unique541/Sprout-Launcher/discussions/categories/q-a
+    about: 登录、下载、模组、联机等常见问题的排查步骤与解决记录。
+  - name: 使用文档与下载
+    url: https://unique541.github.io/SproutLauncher.github.io/
+    about: 前往官网查看功能说明与最新安装包。
