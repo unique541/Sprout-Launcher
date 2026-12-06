@@ -1,0 +1,46 @@
+title: "[疑问] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提问前请先确认：启动器是否为最新版本、日志里的第一条报错是什么。
+        能稳定复现的报错请走 [Issues](/unique541/Sprout-Launcher/issues/new/choose)，这里更适合讨论「为什么这样」「该怎么配」。
+
+  - type: dropdown
+    id: topic
+    attributes:
+      label: 问题类型
+      options:
+        - 微软账号登录
+        - 游戏下载 / 安装
+        - 模组搜索 / 安装 / 更新
+        - 版本与实例管理
+        - 存档扫描
+        - P2P 联机
+        - 界面与性能
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: 问题描述
+      description: 你在做什么、看到了什么、期望是什么
+    validations:
+      required: true
+
+  - type: textarea
+    id: env
+    attributes:
+      label: 环境信息
+      description: 启动器版本、Windows 版本、Java 版本
+    validations:
+      required: false
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: 已经尝试过的办法
+    validations:
+      required: false
